@@ -1,0 +1,5 @@
+requirements.md
+node_modules/
+.env
+.idea/
+.vscode/
