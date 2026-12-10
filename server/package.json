@@ -5,7 +5,8 @@
   "main": "index.js",
   "scripts": {
     "dev": "node --env-file=.env --watch index.ts",
-    "import-history": "node --env-file=.env scripts/import.ts"
+    "import-history": "node --env-file=.env scripts/import.ts",
+    "test": "node --test"
   },
   "keywords": [],
   "type": "module",
