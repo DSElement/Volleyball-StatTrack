@@ -5,6 +5,7 @@
     "target": "esnext",
     "module": "nodenext",
     "types": ["node"],
-    "erasableSyntaxOnly": true
+    "erasableSyntaxOnly": true,
+    "skipLibCheck": true
   }
 }
