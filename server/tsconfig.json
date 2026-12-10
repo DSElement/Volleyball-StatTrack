@@ -4,8 +4,11 @@
     "noEmit": true,
     "target": "esnext",
     "module": "nodenext",
-    "types": ["node"],
+    "types": [
+      "node"
+    ],
     "erasableSyntaxOnly": true,
-    "skipLibCheck": true
+    "skipLibCheck": true,
+    "allowImportingTsExtensions": true
   }
 }

@@ -32,6 +32,8 @@ export const matches = pgTable(
     scoreA: integer("score_a"),
     scoreB: integer("score_b"),
     status: text("status").notNull(),
+    teamA: text("team_a"),
+    teamB: text("team_b"),
   },
   (t) => [
     unique("matches_session_play_order_unique").on(t.sessionId, t.playOrder),

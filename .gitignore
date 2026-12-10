@@ -5,3 +5,4 @@ node_modules/
 .vscode/
 logs.txt
 draft_tables.txt
+server/data/
